@@ -1,0 +1,106 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:#0f172a;
+    color:white;
+    font-family:Arial,sans-serif;
+
+    padding:20px;
+}
+
+.card{
+    width:650px;
+    max-width:100%;
+
+    background:rgba(255,255,255,0.05);
+
+    padding:30px;
+    border-radius:24px;
+
+    backdrop-filter:blur(12px);
+}
+
+h1{
+    text-align:center;
+    color:#38bdf8;
+    margin-bottom:25px;
+}
+
+.search-box{
+    display:flex;
+    gap:10px;
+    margin-bottom:25px;
+}
+
+.search-box input{
+    flex:1;
+
+    padding:14px;
+
+    border:none;
+    outline:none;
+
+    border-radius:12px;
+
+    font-size:16px;
+}
+
+.search-box button{
+    border:none;
+    cursor:pointer;
+
+    padding:14px 22px;
+
+    border-radius:12px;
+
+    background:#38bdf8;
+    color:black;
+
+    font-weight:bold;
+}
+
+.placeholder,
+.error{
+    text-align:center;
+    color:#cbd5e1;
+}
+
+.error{
+    color:#ef4444;
+}
+
+.word-card{
+    background:rgba(255,255,255,0.05);
+
+    padding:20px;
+    border-radius:18px;
+}
+
+.word-card h2{
+    color:#38bdf8;
+    margin-bottom:5px;
+}
+
+.phonetic{
+    color:#94a3b8;
+    margin-bottom:15px;
+}
+
+.meaning{
+    margin-bottom:15px;
+}
+
+.example{
+    font-style:italic;
+    color:#facc15;
+    margin-top:10px;
+}
