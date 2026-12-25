@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Palette Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Color Palette Generator</h1>
+        <p>Discover beautiful color combinations!</p>
+
+        <div class="palette" id="palette">
+            <div class="color-box">
+                <div class="color" style="background:#FF6B6B"></div>
+                <span>#FF6B6B</span>
+                <button onclick="copyColor('#FF6B6B')">Copy</button>
+            </div>
+            <div class="color-box">
+                <div class="color" style="background:#4ECDC4"></div>
+                <span>#4ECDC4</span>
+                <button onclick="copyColor('#4ECDC4')">Copy</button>
+            </div>
+            <div class="color-box">
+                <div class="color" style="background:#FFE66D"></div>
+                <span>#FFE66D</span>
+                <button onclick="copyColor('#FFE66D')">Copy</button>
+            </div>
+            <div class="color-box">
+                <div class="color" style="background:#5F27CD"></div>
+                <span>#5F27CD</span>
+                <button onclick="copyColor('#5F27CD')">Copy</button>
+            </div>
+            <div class="color-box">
+                <div class="color" style="background:#48DBFB"></div>
+                <span>#48DBFB</span>
+                <button onclick="copyColor('#48DBFB')">Copy</button>
+            </div>
+        </div>
+
+        <button class="generate-btn" onclick="generatePalette()">
+            Generate New Palette
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
