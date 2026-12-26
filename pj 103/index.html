@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Typing Speed Tester</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Typing Speed Test</h1>
+        <p>Test your typing speed and accuracy!</p>
+
+        <div class="stats">
+            <div>
+                <h2 id="timer">60</h2>
+                <span>Seconds</span>
+            </div>
+            <div>
+                <h2 id="wpm">0</h2>
+                <span>WPM</span>
+            </div>
+            <div>
+                <h2 id="accuracy">100%</h2>
+                <span>Accuracy</span>
+            </div>
+        </div>
+
+        <div id="passage" class="passage">
+            The quick brown fox jumps over the lazy dog.
+        </div>
+
+        <textarea id="input" placeholder="Start typing here..." disabled></textarea>
+
+        <button id="startBtn" onclick="startTest()">Start Test</button>
+        <button id="restartBtn" onclick="restartTest()">Restart</button>
+
+        <h3 id="result"></h3>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
