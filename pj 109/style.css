@@ -1,0 +1,131 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: #080816;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 380px;
+}
+
+.gradient-card {
+    position: relative;
+    padding: 3px;
+    border-radius: 20px;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.gradient-card::before {
+    content: "";
+    position: absolute;
+    inset: -100%;
+    z-index: -1;
+
+    background: conic-gradient(
+        from 0deg,
+        #ff00cc,
+        #3333ff,
+        #00ffff,
+        #00ff88,
+        #ffcc00,
+        #ff00cc
+    );
+
+    animation: rotateGradient 4s linear infinite;
+}
+
+.card-content {
+    position: relative;
+    background: #111126;
+    color: white;
+    border-radius: 17px;
+    padding: 45px 30px;
+    text-align: center;
+    z-index: 1;
+    transition: 0.3s;
+}
+
+.gradient-card:hover .card-content {
+    background: #171731;
+}
+
+.icon {
+    font-size: 45px;
+    color: #d946ef;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+p {
+    color: #aaaac5;
+    line-height: 1.6;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(90deg, #9333ea, #4f46e5);
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.06);
+    box-shadow: 0 0 20px rgba(147, 51, 234, 0.5);
+}
+
+.message {
+    display: block;
+    color: #c4b5fd;
+    font-size: 12px;
+    margin-top: 18px;
+    min-height: 15px;
+}
+
+@keyframes rotateGradient {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@media (max-width: 480px) {
+    .card-content {
+        padding: 35px 20px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .gradient-card::before {
+        animation: none;
+    }
+}
